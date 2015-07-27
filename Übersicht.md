@@ -5,7 +5,7 @@
 
 ## Clanseite
 #### _Features_
-* Minecraft Dynmap
+* [Minecraft Dynmap](https://github.com/MatSeifert/VMPHomepage/wiki/Minecraft-Dynmap)
 
 #### _Unterseiten_
 * News
