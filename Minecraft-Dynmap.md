@@ -8,7 +8,7 @@ Zum Konfigurieren von Mapcrafter kann die Datei **content/mapcrafter/conf/render
 Bei einer Neukonfiguration sollten die bisherigen Map-Daten gelöscht werden, da sonst unerwünschte Fragmente auftreten können!
 
 ### Cronjob
-Um die Map in regelmäßigen Abständen zu aktualisieren, bietet sich die Einrichtung eine Cronjobs an. Dieser kann das Rendern der Map zu einem bestimmten Zeitpunkt durchführen. Das kann einmal am Tag oder einmal in der Wocher oder alle 5 min (was ich nicht empfehlen würde) gestartet werden. 
+Um die Map in regelmäßigen Abständen zu aktualisieren, bietet sich die Einrichtung eines Cronjobs an. Dieser kann das Rendern der Map zu einem bestimmten Zeitpunkt durchführen. Das kann einmal am Tag oder einmal in der Wocher oder alle 5 min (was ich nicht empfehlen würde) gestartet werden. 
 
 Um einen neuen Cronjob anzulegen wird folgender Befehl aufgerufen:
 ```
